@@ -1,0 +1,5 @@
+,silueta,davies_bouldin,calinski_harabasz,n_grupos,ruido_%,ARI_vs_KMeans,tiempo_s
+Baseline RFM cuantiles,0.197,1.299,563.044,6.0,0.0,0.516,0.0
+K-Means k=4,0.352,0.93,959.429,4.0,0.0,1.0,0.052
+Jerárquico Ward k=4,0.341,0.951,944.824,4.0,0.0,0.755,0.217
+"DBSCAN eps=0.4, ms=6",0.277,1.002,563.704,2.0,4.0,0.141,0.032

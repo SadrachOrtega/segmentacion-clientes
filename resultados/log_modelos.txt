@@ -1,0 +1,39 @@
+Clientes entrenamiento: 3,526 | validación: 1,176 | prueba: 1,176
+
+Baseline RFM por cuantiles:
+                        clientes  porcentaje  Recencia  Frecuencia   Monto
+Perdidos / Hibernando      1664        28.3     453.5         1.4   348.5
+Campeones                  1324        22.5      20.0        16.9  9045.7
+Leales                     1206        20.5      73.9         5.8  2269.9
+En riesgo                   683        11.6     364.6         5.3  2436.1
+Nuevos / Prometedores       560         9.5      27.8         1.8   416.0
+Necesitan atención          441         7.5     110.2         1.6   417.1
+
+Barrido de k:
+       inercia  silueta_train  silueta_val
+k                                        
+2   5135.7877         0.4394       0.4370
+3   3807.3699         0.3499       0.3514
+4   2952.6462         0.3671       0.3714
+5   2489.9554         0.3461       0.3571
+6   2152.3494         0.3338       0.3399
+7   1930.2927         0.3019       0.2968
+8   1745.6362         0.3047       0.2952
+9   1595.8683         0.2935       0.2803
+10  1477.2361         0.2941       0.2854
+
+Comparación con el baseline (conjunto de prueba):
+                         silueta  davies_bouldin  calinski_harabasz  n_grupos
+Baseline RFM cuantiles    0.197           1.299            563.044       6.0
+K-Means k=4               0.352           0.930            959.429       4.0
+K-Means k=6               0.333           0.952            904.373       6.0
+
+Perfil K-Means k=4:
+          Clientes  Recencia  Frecuencia    Monto
+Cluster                                         
+0            1977     396.2         1.4    319.7
+1            1195      27.6        19.3  10735.2
+2            1417     232.4         5.1   1977.9
+3            1289      29.5         3.1    862.4
+
+Varianza explicada PCA (2 comp.): 0.951

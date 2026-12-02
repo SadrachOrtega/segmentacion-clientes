@@ -1,0 +1,43 @@
+Centros de K-Means en unidades originales:
+   Recencia  Frecuencia   Monto                   Segmento
+0     340.8         1.3   253.8                   Perdidos
+1      15.4        14.8  5751.1                        VIP
+2     183.9         4.7  1578.5                  En riesgo
+3      22.3         2.8   693.3  Recientes poco frecuentes
+
+Modelo guardado en modelos\segmentador.joblib
+
+Perfil de los segmentos:
+                            Clientes  Recencia  Frecuencia    Monto  %_clientes  %_ventas                            Campaña
+Segmento                                                                                                                   
+VIP                            1195      27.6        19.3  10735.2        20.3      73.8  Fidelizar y mantenerlos comprando
+Recientes poco frecuentes      1289      29.5         3.1    862.4        21.9       6.4       Que vuelvan a comprar pronto
+En riesgo                      1417     232.4         5.1   1977.9        24.1      16.1    Recuperarlos antes de perderlos
+Perdidos                       1977     396.2         1.4    319.7        33.6       3.6           Reactivar con bajo costo
+
+Cruce baseline (filas) vs K-Means (columnas), n° de clientes:
+ K-Means                 VIP  Recientes poco frecuentes  En riesgo  Perdidos
+Baseline                                                                   
+Campeones              1074                        155         95         0
+En riesgo                14                          0        648        21
+Leales                  107                        506        589         4
+Necesitan atención        0                        108         26       307
+Nuevos / Prometedores     0                        520          0        40
+Perdidos / Hibernando     0                          0         59      1605
+
+% de clientes de cada región en cada segmento:
+ Región                     Otros países  Reino Unido  Total
+Segmento                                                   
+VIP                                22.7         20.1   20.3
+Recientes poco frecuentes          22.7         21.9   21.9
+En riesgo                          26.9         23.8   24.1
+Perdidos                           27.7         34.2   33.6
+
+Gasto mediano por región (£):
+ Región
+Otros países    1231.5
+Reino Unido      829.7
+Silueta Reino Unido: 0.370 (5350 clientes)
+Silueta Otros países: 0.329 (528 clientes)
+
+VIP con más de 180 días sin comprar: 14 de 1195

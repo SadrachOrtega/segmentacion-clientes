@@ -1,0 +1,7 @@
+Importante leer antes.
+
+Las instrucciones completas están en README.md.
+Los logs se encuentran en la carpeta de resultados, estos se generan cuando realizamos run_all.py.
+La interfaz se abre con:  cd src  y luego  streamlit run app.py
+La interfaz necesita el modelo guardado (modelos/segmentador.joblib), que se crea al ejecutar run_all.py.
+Para probar la opción "Subir CSV propio" de la interfaz se puede usar data/ejemplo_clientes.csv.

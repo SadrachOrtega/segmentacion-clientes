@@ -1,0 +1,19 @@
+filas_originales                1,067,371
+sin_cliente_eliminadas            243,007
+cancelaciones_eliminadas           18,744
+cantidad_o_precio_invalido             71
+duplicados_eliminados              26,124
+filas_finales                     779,425
+
+Clientes únicos: 5,878
+       Recencia  Frecuencia      Monto
+count   5878.00     5878.00    5878.00
+mean     201.33        6.29    2955.90
+std      209.34       13.01   14440.85
+min        1.00        1.00       2.95
+25%       26.00        1.00     342.28
+50%       96.00        3.00     867.74
+75%      380.00        7.00    2248.30
+max      739.00      398.00  580987.04
+
+Transacciones limpias guardadas en data\processed\transacciones_limpias.csv.gz (5.4 MB)

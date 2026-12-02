@@ -1,0 +1,34 @@
+Comparación de configuraciones (conjunto de validación, n = 1176 ):
+                                               silueta  davies_bouldin  calinski_harabasz  silueta_espacio_ref  ARI_vs_A_k4
+configuracion                               k                                                                              
+A: RFM + log1p + StandardScaler             4    0.371           0.909           1068.005                0.371        1.000
+                                            5    0.357           0.934           1036.745                0.357        0.666
+B: RFM sin log + StandardScaler             4    0.602           0.666           1093.076                0.226        0.185
+                                            5    0.605           0.554           1031.554                0.224        0.184
+C: RFM + log1p + RobustScaler               4    0.366           0.931           1063.375                0.365        0.903
+                                            5    0.345           0.944           1028.653                0.342        0.622
+D: RFM + Productos + log1p + StandardScaler 4    0.313           1.082            853.622                0.315        0.681
+                                            5    0.271           1.099            789.748                0.258        0.477
+
+Tamaño de los grupos con k=4 (validación):
+  A: RFM + log1p + StandardScaler               [256, 260, 273, 387]
+  B: RFM sin log + StandardScaler               [2, 71, 379, 724]
+  C: RFM + log1p + RobustScaler                 [253, 257, 283, 383]
+  D: RFM + Productos + log1p + StandardScaler   [258, 269, 282, 367]
+
+Estabilidad entre semillas (A, k=4):
+ semilla  silueta_val  ARI_vs_semilla_42
+      42       0.3714             1.0000
+       0       0.3714             0.9877
+       1       0.3714             0.9877
+       2       0.3714             0.9877
+       3       0.3714             0.9877
+       4       0.3716             0.9749
+       5       0.3714             0.9877
+       6       0.3714             0.9877
+       7       0.3714             0.9877
+       8       0.3715             0.9857
+       9       0.3714             0.9881
+
+Silueta: media 0.3714 | desv. est. 0.0001
+ARI vs semilla 42: mín 0.9749 | media 0.9863

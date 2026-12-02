@@ -1,0 +1,9 @@
+configuracion,k,silueta,davies_bouldin,calinski_harabasz,silueta_espacio_ref,ARI_vs_A_k4
+A: RFM + log1p + StandardScaler,4,0.371,0.909,1068.005,0.371,1.0
+A: RFM + log1p + StandardScaler,5,0.357,0.934,1036.745,0.357,0.666
+B: RFM sin log + StandardScaler,4,0.602,0.666,1093.076,0.226,0.185
+B: RFM sin log + StandardScaler,5,0.605,0.554,1031.554,0.224,0.184
+C: RFM + log1p + RobustScaler,4,0.366,0.931,1063.375,0.365,0.903
+C: RFM + log1p + RobustScaler,5,0.345,0.944,1028.653,0.342,0.622
+D: RFM + Productos + log1p + StandardScaler,4,0.313,1.082,853.622,0.315,0.681
+D: RFM + Productos + log1p + StandardScaler,5,0.271,1.099,789.748,0.258,0.477

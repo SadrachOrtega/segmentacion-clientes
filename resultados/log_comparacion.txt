@@ -1,0 +1,47 @@
+Clientes entrenamiento: 3,526 | validación: 1,176 | prueba: 1,176
+
+Convergencia K-Means: el modelo final se detuvo en 14 iteraciones (inercia 2952.6)
+iteracion      1        2        3        4        5       6        7        8        9        10       11       12       13       14       15
+inercia    3183.2  3076.86  3039.66  3012.98  2991.68  2977.8  2970.32  2964.55  2959.46  2956.47  2954.59  2953.17  2952.78  2952.65  2952.65
+
+Jerárquico (Ward), barrido de k:
+    silueta_train  silueta_val
+k                            
+2         0.4080       0.4361
+3         0.3210       0.3518
+4         0.2846       0.3565
+5         0.2823       0.3391
+6         0.2955       0.3385
+7         0.2489       0.2912
+8         0.2388       0.2838
+
+DBSCAN, barrido de parámetros (validación):
+  min_samples  eps  grupos  ruido_%  silueta_sin_ruido
+           6  0.2      16     24.3              0.007
+           6  0.3       4      6.4              0.121
+           6  0.4       2      2.8              0.299
+           6  0.5       2      1.5              0.297
+           6  0.6       1      0.7                NaN
+          10  0.2      15     35.8             -0.026
+          10  0.3       4     10.9              0.118
+          10  0.4       3      3.5              0.210
+          10  0.5       2      1.9              0.295
+          10  0.6       1      1.0                NaN
+          20  0.2      10     67.9              0.313
+          20  0.3       4     23.6              0.135
+          20  0.4       2      7.2              0.311
+          20  0.5       2      2.6              0.299
+          20  0.6       1      1.7                NaN
+
+Comparación de técnicas (conjunto de prueba, n = 1176 ):
+                         silueta  davies_bouldin  calinski_harabasz  n_grupos  ruido_%  ARI_vs_KMeans  tiempo_s
+Baseline RFM cuantiles    0.197           1.299            563.044       6.0      0.0          0.516     0.000
+K-Means k=4               0.352           0.930            959.429       4.0      0.0          1.000     0.052
+Jerárquico Ward k=4       0.341           0.951            944.824       4.0      0.0          0.755     0.217
+DBSCAN eps=0.4, ms=6      0.277           1.002            563.704       2.0      4.0          0.141     0.032
+
+Tamaño de los grupos en prueba (-1 = ruido):
+  Baseline RFM cuantiles       {0: 141, 1: 261, 2: 325, 3: 105, 4: 238, 5: 106}
+  K-Means k=4                  {0: 409, 1: 222, 2: 291, 3: 254}
+  Jerárquico Ward k=4          {0: 311, 1: 230, 2: 356, 3: 279}
+  DBSCAN eps=0.4, ms=6         {-1: 47, 0: 816, 1: 313}

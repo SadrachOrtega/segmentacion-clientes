@@ -1,0 +1,4 @@
+,silueta,davies_bouldin,calinski_harabasz,n_grupos
+Baseline RFM cuantiles,0.197,1.299,563.044,6.0
+K-Means k=4,0.352,0.93,959.429,4.0
+K-Means k=6,0.333,0.952,904.373,6.0

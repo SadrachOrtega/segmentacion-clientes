@@ -1,0 +1,12 @@
+# Entorno virtual y archivos temporales de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datos pesados que se regeneran con src/datos.py
+data/raw/
+data/processed/transacciones.csv
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
