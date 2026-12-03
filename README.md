@@ -88,3 +88,6 @@ requirements.txt   librerías necesarias
 
 ## Aviso
 Los resultados son académicos: las campañas sugeridas son una propuesta basada en el perfil de cada grupo y no se probaron con una empresa real.
+
+
+Nota: Este README.md fue elaborado con apoyo de IA (Claude) en el diseño, formalización, organización y estructuración de su contenido.
